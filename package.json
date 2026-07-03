@@ -1,0 +1,11 @@
+{
+  "name": "seanbeverlystyle",
+  "version": "1.0.0",
+  "description": "Sean Beverly Style - Premium Hair Styling Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=3000"
+  },
+  "private": true
+}
